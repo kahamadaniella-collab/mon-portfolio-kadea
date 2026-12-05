@@ -1,0 +1,555 @@
+/* ================================
+   1. RÉINITIALISATION
+================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* ================================
+   2. COULEURS DU PORTFOLIO
+================================ */
+
+:root {
+    --vert-principal: #166534;
+    --vert-clair: #22c55e;
+    --vert-fonce: #14532d;
+
+    --dore: #d4a72c;
+
+    --fond: #f7faf7;
+    --blanc: #ffffff;
+
+    --texte: #172033;
+    --texte-secondaire: #64748b;
+
+    --bordure: #e2e8f0;
+}
+
+
+/* ================================
+   3. STYLE GÉNÉRAL
+================================ */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--fond);
+    color: var(--texte);
+    line-height: 1.6;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+/* ================================
+   4. NAVIGATION
+================================ */
+
+header {
+    background-color: var(--blanc);
+    border-bottom: 1px solid var(--bordure);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    max-width: 1100px;
+    margin: auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 18px 30px;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--vert-fonce);
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+}
+
+nav ul a {
+    font-size: 14px;
+    color: var(--texte-secondaire);
+
+    transition: 0.3s;
+}
+
+nav ul a:hover {
+    color: var(--vert-principal);
+}
+/* ================================
+   4. NAVIGATION
+================================ */
+
+header {
+    background-color: var(--blanc);
+    border-bottom: 1px solid var(--bordure);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    max-width: 1100px;
+    margin: auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 18px 30px;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--vert-fonce);
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+}
+
+nav ul a {
+    font-size: 14px;
+    color: var(--texte-secondaire);
+
+    transition: 0.3s;
+}
+
+nav ul a:hover {
+    color: var(--vert-principal);
+}
+/* ================================
+   5. SECTION ACCUEIL
+================================ */
+
+.hero {
+    max-width: 1000px;
+    margin: auto;
+
+    padding: 100px 30px 80px;
+
+    text-align: center;
+}
+.hero h1 {
+    max-width: 800px;
+
+    margin: auto;
+
+    font-size: 48px;
+    line-height: 1.15;
+
+    color: var(--texte);
+
+    margin-bottom: 20px;
+}
+.badge {
+    display: inline-block;
+
+    background-color: #ecfdf5;
+    color: var(--vert-principal);
+
+    border: 1px solid #bbf7d0;
+
+    padding: 7px 15px;
+
+    border-radius: 30px;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    margin-bottom: 25px;
+}
+.hero h1 {
+    max-width: 800px;
+
+    margin: auto;
+
+    font-size: 48px;
+    line-height: 1.15;
+
+    color: var(--texte);
+
+    margin-bottom: 20px;
+}
+.intro {
+    max-width: 680px;
+
+    margin: 0 auto 30px;
+
+    color: var(--texte-secondaire);
+
+    font-size: 16px;
+
+    line-height: 1.8;
+}
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+
+    margin-top: 25px;
+}
+.btn-primary {
+    display: inline-block;
+
+    background-color: var(--vert-principal);
+    color: white;
+
+    padding: 12px 22px;
+
+    border-radius: 8px;
+
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: var(--vert-fonce);
+    transform: translateY(-2px);
+}
+.btn-secondary {
+    display: inline-block;
+
+    background-color: white;
+    color: var(--vert-principal);
+
+    border: 1px solid var(--vert-principal);
+
+    padding: 12px 22px;
+
+    border-radius: 8px;
+
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+.btn-secondary:hover {
+    background-color: #ecfdf5;
+}
+/* ================================
+   TITRES DES SECTIONS
+================================ */
+
+.competences,
+.philosophie,
+.projets {
+    max-width: 1000px;
+    margin: auto;
+
+    padding: 70px 30px;
+}
+
+.section-label {
+    color: var(--vert-principal);
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 8px;
+}
+
+.competences h2,
+.philosophie h2,
+.projets h2 {
+    font-size: 32px;
+
+    color: var(--texte);
+
+    margin-bottom: 10px;
+}
+
+.section-description {
+    color: var(--texte-secondaire);
+
+    max-width: 650px;
+
+    margin-bottom: 35px;
+}
+.competences-container {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 18px;
+}
+.competence-card {
+    background-color: var(--blanc);
+
+    border: 1px solid var(--bordure);
+
+    border-radius: 14px;
+
+    padding: 25px;
+
+    min-height: 230px;
+
+    transition: 0.3s;
+}
+.competence-card:hover {
+    transform: translateY(-5px);
+
+    border-color: #86efac;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+}
+.competence-card:hover {
+    transform: translateY(-5px);
+
+    border-color: #86efac;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+}
+.competence-icon {
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #f0fdf4;
+
+    border-radius: 10px;
+
+    margin-bottom: 18px;
+
+    font-size: 20px;
+}
+
+.competence-card h3 {
+    font-size: 18px;
+
+    margin-bottom: 10px;
+
+    color: var(--vert-fonce);
+}
+.competence-card p {
+    font-size: 14px;
+
+    color: var(--texte-secondaire);
+
+    margin-bottom: 18px;
+}
+.competence-card span {
+    display: inline-block;
+
+    background-color: #f0fdf4;
+
+    color: var(--vert-principal);
+
+    padding: 4px 9px;
+
+    border-radius: 20px;
+
+    font-size: 11px;
+
+    font-weight: 600;
+}
+.philosophie-card {
+    background-color: white;
+
+    border: 1px solid var(--bordure);
+
+    border-left: 5px solid var(--vert-principal);
+
+    border-radius: 12px;
+
+    padding: 35px;
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.04);
+}
+.citation {
+    font-size: 20px;
+
+    font-style: italic;
+
+    color: var(--texte);
+
+    margin-bottom: 15px;
+}
+.auteur {
+    color: var(--vert-principal);
+
+    font-size: 14px;
+
+    font-weight: 600;
+}
+.projets-container {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 20px;
+}
+.projet-card {
+    background-color: white;
+
+    border: 1px solid var(--bordure);
+
+    border-radius: 14px;
+
+    overflow: hidden;
+
+    transition: 0.3s;
+}
+.projet-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+.projet-image {
+    height: 160px;
+
+    background-color: #dcfce7;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    color: var(--vert-principal);
+
+    font-size: 13px;
+
+    font-weight: 600;
+}
+.projet-content {
+    padding: 20px;
+}
+
+.projet-content h3 {
+    color: var(--texte);
+
+    font-size: 18px;
+
+    margin-bottom: 8px;
+}
+
+.projet-content p {
+    color: var(--texte-secondaire);
+
+    font-size: 14px;
+
+    margin-bottom: 15px;
+}
+.technologies {
+    display: flex;
+
+    gap: 7px;
+
+    flex-wrap: wrap;
+}
+
+.technologies span {
+    background-color: #f0fdf4;
+
+    color: var(--vert-principal);
+
+    padding: 4px 8px;
+
+    border-radius: 5px;
+
+    font-size: 10px;
+
+    font-weight: 600;
+}
+.contact {
+    max-width: 1000px;
+
+    margin: 50px auto;
+
+    padding: 70px 30px;
+
+    text-align: center;
+
+    background-color: var(--vert-fonce);
+
+    color: white;
+
+    border-radius: 20px;
+}
+
+.contact .section-label {
+    color: #facc15;
+}
+
+.contact h2 {
+    font-size: 34px;
+
+    margin-bottom: 12px;
+}
+
+.contact p {
+    max-width: 550px;
+
+    margin: 0 auto 25px;
+
+    color: #d1fae5;
+}
+/* ================================
+   VERSION MOBILE
+================================ */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        padding-top: 70px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .competences-container {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .projets-container {
+        grid-template-columns: 1fr;
+    }
+
+}
